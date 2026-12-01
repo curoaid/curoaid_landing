@@ -420,7 +420,7 @@ export default function CuroAidHero({
               <div className="metric-details">
                 <span className="metric-value">Care Across</span>
                 {/* <span className="metric-label">Chennai &amp; Beyond</span> */}
-                <span className="metric-label">Over All India </span>
+                <span className="metric-label">India </span>
 
               </div>
             </div>
