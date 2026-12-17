@@ -180,7 +180,7 @@ export const enquiryServices: EnquiryService[] = [
             "Explore rental or purchase options",
             "Arrange delivery information where available",
         ],
-        image:medicalEquipmentImage,
+        image: medicalEquipmentImage,
         seoTitle: "Medical Equipment Enquiry | CuroAid",
         seoDescription:
             "Enquire about medical and hospital equipment for home care.",
@@ -202,6 +202,28 @@ export const enquiryServices: EnquiryService[] = [
         seoDescription:
             "Enquire about home medicine delivery services with CuroAid.",
     },
+
+    {
+        slug: "old-age-home",
+        title: "Paid Old Age Home Services",
+        shortTitle: "Old Age Home",
+        headline: "Comfortable & Caring Residential Living for Senior Citizens",
+        description:
+            "Enquire about paid old age home accommodation through CuroAid, with daily food, housekeeping, room maintenance and support for elderly residents.",
+        benefits: [
+            "Comfortable residential accommodation",
+            "Daily food and meal arrangements included",
+            "Regular room cleaning and housekeeping",
+            "General facility maintenance managed by CuroAid",
+            "Daily living assistance based on individual needs",
+            "Healthcare coordination and additional support",
+        ],
+        image: nriElderCareImage,
+        seoTitle: "Paid Old Age Home Services | CuroAid",
+        seoDescription:
+            "Looking for a paid old age home for your parents? Enquire with CuroAid about comfortable accommodation, daily food, housekeeping and elderly care support.",
+    },
+
 ];
 
 export function getEnquiryService(slug: string) {

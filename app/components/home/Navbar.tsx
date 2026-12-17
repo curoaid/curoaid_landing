@@ -319,6 +319,7 @@ export const services = [
     { name: "Veterinary Doctor at Home", href: "veterinary-doctor-home-visit" },
     { name: "Medical Equipment Rental And Sale", href: "/medical-equipment-rental-sale" },
     { name: "Home Medicine Delivery  ", href: "/home-medicine-delivery" },
+    { name: "Paid Old Age Home", href: "/old-age-home" }
 
 
 ];
@@ -355,7 +356,7 @@ export default function Navbar() {
             return nextState;
         });
     };
-    const{openBooking} = useBooking();
+    const { openBooking } = useBooking();
 
     return (
         <header className="relative z-50 w-full transition-all duration-300">
@@ -446,7 +447,7 @@ export default function Navbar() {
                     >
                         Team
                     </Link>
-                     <Link
+                    <Link
                         href="/contact"
                         className="text-[16px] font-medium text-white transition-colors hover:text-white/80"
                     >
@@ -456,7 +457,7 @@ export default function Navbar() {
 
                 {/* Desktop Contact */}
                 <div
-                    
+
                     className="hidden items-center justify-center md:flex"
                 >
                     <GradientButton
@@ -566,7 +567,7 @@ export default function Navbar() {
                         >
                             About Us
                         </Link>
-                         <Link
+                        <Link
                             href="/contact"
                             role="menuitem"
                             onClick={closeMobileMenu}
@@ -578,7 +579,7 @@ export default function Navbar() {
 
                         {/* Contact */}
                         <div
-                           
+
                             role="menuitem"
                             onClick={closeMobileMenu}
                             className="flex items-center text-[16px] font-medium leading-6 text-[#3f4847] transition-colors hover:text-[#4cc6f0]"

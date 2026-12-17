@@ -32,7 +32,8 @@ const services = [
     "Blood Test at Home",
     "NRI Patient Care",
     "Medical Equipment Rental",
-    "Medicine Delivery"
+    "Medicine Delivery",
+    "Old Age Home Services",
 
 ];
 

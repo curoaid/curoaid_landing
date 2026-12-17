@@ -76,6 +76,7 @@ const services = [
     name: "Medical Equipment Rental And Sale",
     href: "/medical-equipment-rental-sale",
   },
+  { name: "Paid Old Age Home", href: "/old-age-home" },
 ];
 
 const headingClass =
@@ -223,7 +224,7 @@ export default function Footer() {
 
           {/* CuroAid Copyright */}
           <p className="text-sm text-[#454646]">
-              © {year} Muniah Technologies. All Rights Reserved.
+            © {year} Muniah Technologies. All Rights Reserved.
           </p>
 
           {/* Ownership */}

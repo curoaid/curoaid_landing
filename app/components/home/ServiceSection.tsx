@@ -107,6 +107,14 @@ const services = [
         icon: imgPhysioIcon,
         link: "/home-medicine-delivery",
     },
+    {
+        title: "OLD AGE HOME SERVICES",
+        subtitle:
+            "Find a safe, comfortable, and caring home for your elderly loved ones, with dedicated support, daily assistance, and compassionate care.",
+        image: medicineBannerImage,
+        icon: imgPhysioIcon,
+        link: "/old-age-home",
+    },
 ];
 
 export default function ServicesSection() {
