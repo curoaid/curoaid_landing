@@ -205,18 +205,17 @@ export const enquiryServices: EnquiryService[] = [
 
     {
         slug: "old-age-home",
-        title: "Paid Old Age Home Services",
-        shortTitle: "Old Age Home",
-        headline: "Comfortable & Caring Residential Living for Senior Citizens",
-        description:
-            "Enquire about paid old age home accommodation through CuroAid, with daily food, housekeeping, room maintenance and support for elderly residents.",
+        title: "Residential Senior Care",
+        shortTitle: "Residential Senior Care",
+        headline: "Residential Senior Care With Support for Everyday Living",
+        description: "Explore paid old age home options for yourself or a loved one. CuroAid helps you compare accommodation, daily support and fees so you can choose a home that feels right.\n\n What Our CuroAid Team Can Help You With",
         benefits: [
-            "Comfortable residential accommodation",
-            "Daily food and meal arrangements included",
-            "Regular room cleaning and housekeeping",
-            "General facility maintenance managed by CuroAid",
+            "Finding available rooms in your preferred location",
+            "Understanding which meals and housekeeping services are included",
+            "Checking what help is available with everyday activities",
+            "Asking about healthcare coordination and additional support",
             "Daily living assistance based on individual needs",
-            "Healthcare coordination and additional support",
+            "Understanding monthly fees, deposits and the admission process Services, fees and availability vary by home.",
         ],
         image: nriElderCareImage,
         seoTitle: "Paid Old Age Home Services | CuroAid",

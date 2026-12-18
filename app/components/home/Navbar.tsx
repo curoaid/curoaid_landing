@@ -319,7 +319,7 @@ export const services = [
     { name: "Veterinary Doctor at Home", href: "veterinary-doctor-home-visit" },
     { name: "Medical Equipment Rental And Sale", href: "/medical-equipment-rental-sale" },
     { name: "Home Medicine Delivery  ", href: "/home-medicine-delivery" },
-    { name: "Paid Old Age Home", href: "/old-age-home" }
+    // { name: "Paid Old Age Home", href: "/old-age-home" }
 
 
 ];

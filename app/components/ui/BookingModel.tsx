@@ -455,13 +455,13 @@ const SERVICES = [
   { key: "yoga", name: "Yoga", enquiryType: "yoga", path: "/yoga-at-home" },
   { key: "nri-care", name: "NRI Patient Care", enquiryType: "nri-care", path: "/nri-elder-care" },
   { key: "equipment", name: "Hospital Equipment", enquiryType: "hospital-equipment", path: "/medical-equipment-rental-sale" },
-  { key: "blood-test", name: "Renal Blood Test", enquiryType: "renal-test", path: "/blood-test-at-home" },
-  {
-    key: "old-age-home",
-    name: "Paid Old Age Home",
-    enquiryType: "old-age-home",
-    path: "/old-age-home"
-  },
+  { key: "blood-test", name: "Blood Test at Home", enquiryType: "renal-test", path: "/blood-test-at-home" },
+  // {
+  //   key: "old-age-home",
+  //   name: "Paid Old Age Home",
+  //   enquiryType: "old-age-home",
+  //   path: "/old-age-home"
+  // },
 ];
 
 export default function BookingModal({

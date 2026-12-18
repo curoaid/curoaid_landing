@@ -76,7 +76,7 @@ const services = [
     name: "Medical Equipment Rental And Sale",
     href: "/medical-equipment-rental-sale",
   },
-  { name: "Paid Old Age Home", href: "/old-age-home" },
+  // { name: "Paid Old Age Home", href: "/old-age-home" },
 ];
 
 const headingClass =

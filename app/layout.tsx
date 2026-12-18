@@ -86,7 +86,7 @@ export default function RootLayout({
         <GoogleTagManager gtmId="GTM-KGZ93M4P" />
         <GoogleAnalytics gaId="G-H7NWGY6RRY" />
         <FloatingContactButtons />
-        <VathalaAnnouncementPopup/>
+        {/* <VathalaAnnouncementPopup/> */}
       </body>
     </html>
   );

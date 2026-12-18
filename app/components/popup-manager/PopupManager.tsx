@@ -24,7 +24,7 @@ export default function PopupManager() {
                 isOpen={isBookingOpen}
                 onClose={() => setIsBookingOpen(false)}
             />
-            <VathalaAnnouncementPopup />
+            {/* <VathalaAnnouncementPopup /> */}
         </>
     );
 }
